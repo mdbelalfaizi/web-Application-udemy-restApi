@@ -1,0 +1,2 @@
+insert into user_details(id,name,birth_date)values(101,'Belal',current_date()),(102,'Faizi Md',current_date()),(103,'Faizi Md Belal',current_date())
+insert into post_table(p_id,user_id,description)values(1,101,'I am learning hibernate'),(2,101,'Am also learning Spring-boot'),(3,102,'I am learning AWS'),(4,102,'Am also learning Python')
